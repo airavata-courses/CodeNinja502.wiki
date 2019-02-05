@@ -1,6 +1,6 @@
 # Welcome to the CodeNinja502 wiki!
 ## Project Name: “Project-Hub”
-### Project Description: A portal to showcase projects/work using posts and people can seek advice or help from experts in the corresponding fields. Connect with the best. This portal can also be used as a project portfolio. Showcase your portfolio and get hired.
+#### Project Description: A portal to showcase projects/work using posts and people can seek advice or help from experts in the corresponding fields. Connect with the best. This portal can also be used as a project portfolio. Showcase your portfolio and get hired.
 
 #### User Story
 ##### Main Features
