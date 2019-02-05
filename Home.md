@@ -17,3 +17,6 @@
  - Content Recommendation
  - Webinars hosting
  - Ads
+
+
+#### Milestone 1: https://github.com/airavata-courses/CodeNinja502/tree/Assignment-1
