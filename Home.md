@@ -23,4 +23,8 @@
  - Ads
 
 
-#### Milestone 1: https://github.com/airavata-courses/CodeNinja502/tree/Assignment-1
+#### Milestone 1
+ - Source Code: https://github.com/airavata-courses/CodeNinja502/tree/Assignment-1
+ - Installation Steps: https://github.com/airavata-courses/CodeNinja502/blob/Assignment-1/installation.md
+
+
