@@ -11,3 +11,17 @@
  - Developed pipelines in Jenkins for continuous integration and deployment (CI/CD)
 
 ### Continuous Integration and Delivery (CI/CD)
+ - Fetch Service
+   - This service was developed using Spring Boot and Maven
+   - It is running on jetstream at http://149.165.169.156:9090/getLinks
+   - Integration:  A pipeline project was created in Jenkins which used to build the application every time a commit is made on GitHub. A jenkins file was configured in such a way that it build the entire project first and on successful build, it called another project to build as the last stage of pipeline.
+   - Deployment: A freestyle Jenkins project was created which was triggered when integration was successfully completed (previous step). This project published the contents of last successful build over ssh. It then builds the maven project again. The last step was to check if the JAR is already running. It was running, commands are run over ssh to kill the corresponding process and then run the new JAR else directly run the JAR.
+ - As soon as any changes are pushed to a microservice branch in Github, it's associated pipeline is triggered in Jenkins where it is build and tested on the dev instance and deployed to the microservice's production instance.
+ - Frontend
+   - This service was developed using ReactJS and Redux.
+ - Login Service
+   - This service was developed using NodeJS.
+   - This service is running at  
+ - Upload Service
+   - This service was developed using GoLang.
+   - This service is running at http://149.165.156.133:8082/rpc
