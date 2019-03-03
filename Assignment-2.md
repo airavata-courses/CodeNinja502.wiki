@@ -20,11 +20,11 @@
 ### Continuous Integration and Delivery (CI/CD)
  - Steps to test our CI/CD:
    - Login to our [Jenkins](http://149.165.156.159:8080/)
-   - Goto "buildAndDeployAll" project and click Build Now in the left pane
-   - Once the build is completed the application goes live at [ProjectHub](http://149.165.169.30:3000/login)
+   - Once all the build are completed the application goes live at [ProjectHub](http://149.165.169.30:3000/login)
  - Build History
 ![Jenkins Build History](https://github.com/airavata-courses/CodeNinja502/blob/master/jen.png) 
  - Fetch Service
+   - To build and deploy this service, please go to item named "fetch_service_2_ci" and click on "Build Now" in the left pane.
    - This service was developed using Spring Boot and Maven
    - It is running on jetstream at [Fetch](http://149.165.169.156:9090/getLinks)
    - Integration:  A pipeline project was created in Jenkins which used to build the application every time a commit is made on GitHub. A jenkins file was configured in such a way that it build the entire project first and on successful build, it called another project to build as the last stage of pipeline.
@@ -32,13 +32,20 @@
  - As soon as any changes are pushed to a microservice branch in Github, it's associated pipeline is triggered in Jenkins where it is build and tested on the dev instance and deployed to the microservice's production instance.
  - Frontend
    - This service was developed using ReactJS and Redux.
+   - To build and deploy this service, please go to item named "frontend" and click on "Build Now" in the left pane.
    - This service is running at [Frontend](http://149.165.169.30:3000/login)
  - Login Service
    - This service was developed using NodeJS.
+   - To build and deploy this service, please go to item named "login_service" and click on "Build Now" in the left pane.
    - This service is running at [Login](http://149.165.170.76:5000/)
  - Upload Service
    - This service was developed using GoLang.
+   - To build and deploy this service, please go to item named "go_basic" and click on "Build Now" in the left pane.
    - This service is running at [Upload](http://149.165.156.133:8082/rpc)
+ - Gateway Service
+   - This service was developed using NodeJS.
+   - To build and deploy this service, please go to item named "gateway" and click on "Build Now" in the left pane.
+ 
 
 ### Service Registration and Discovery
 ### Application Access/Testing
