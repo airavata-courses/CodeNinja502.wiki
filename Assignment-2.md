@@ -19,9 +19,10 @@
  - As soon as any changes are pushed to a microservice branch in Github, it's associated pipeline is triggered in Jenkins where it is build and tested on the dev instance and deployed to the microservice's production instance.
  - Frontend
    - This service was developed using ReactJS and Redux.
+   - This service is running at http://149.165.169.30:3000/login
  - Login Service
    - This service was developed using NodeJS.
-   - This service is running at  
+   - This service is running at http://149.165.170.76:5000/
  - Upload Service
    - This service was developed using GoLang.
    - This service is running at http://149.165.156.133:8082/rpc
