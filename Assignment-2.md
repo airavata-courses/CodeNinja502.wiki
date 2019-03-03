@@ -7,7 +7,7 @@
  - Functionality Improvement
 
 ## Tasks Done
- - Implemented the service discovery feature using Consul.
+ - Implemented the service registration discovery feature using Consul.
  - Developed pipelines in Jenkins for continuous integration and deployment (CI/CD)
 
 ### Continuous Integration and Delivery (CI/CD)
@@ -25,3 +25,5 @@
  - Upload Service
    - This service was developed using GoLang.
    - This service is running at http://149.165.156.133:8082/rpc
+
+### Service Registration and Discovery
