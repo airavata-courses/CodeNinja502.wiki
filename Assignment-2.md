@@ -18,6 +18,8 @@
  - Developed pipelines in Jenkins for continuous integration and deployment (CI/CD)
 
 ### Continuous Integration and Delivery (CI/CD)
+ - Build History
+   - ![Jenkins Build History](https://github.com/airavata-courses/CodeNinja502/blob/master/jen.jpg) 
  - Fetch Service
    - This service was developed using Spring Boot and Maven
    - It is running on jetstream at http://149.165.169.156:9090/getLinks
