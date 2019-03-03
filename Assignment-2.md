@@ -18,6 +18,10 @@
  - Developed pipelines in Jenkins for continuous integration and deployment (CI/CD)
 
 ### Continuous Integration and Delivery (CI/CD)
+ - Steps to test our CI/CD:
+   - Login to our [Jenkins](http://149.165.156.159:8080/)
+   - Goto "buildAndDeployAll" project and click Build Now in the left pane
+   - Once the build is completed the application goes live at [ProjectHub](http://149.165.169.30:3000/login)
  - Build History
 ![Jenkins Build History](https://github.com/airavata-courses/CodeNinja502/blob/master/jen.png) 
  - Fetch Service
