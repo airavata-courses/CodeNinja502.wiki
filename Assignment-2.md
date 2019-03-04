@@ -48,7 +48,20 @@
    - To build and deploy this service, please go to item named "gateway" and click on "Build Now" in the left pane.
  
 
-### Service Registration and Discovery
+### Service Registration , Discovery and Configuration manegement
+- Consul by HashiCorp is used for service discovery. Salient features of Consul used in the project are listed below
+1. We are eliminating the use of hard-coded API calls to servers by using using Consul's discovery feature. 
+A Generic API call which looks like this
+ `http://149.165.169.30:9090/getLinks` 
+becomes
+ `http://fetchservice.service.consul:9090/getLinks` 
+Thus masking the IP addresses so that even if we install the fetch service in another instance having a different public IP, there wont be any code change in the API call definition. Name resolution will be done in all the consul cluster members.
+2. Load Balancing - By using consul's service discovery, we are able to have multiple instances of same service running simultaneously and also share the load among them. Though right now all the services are running on individual instances, but load balancing was extensively tested satisfactorily.
+3. All the service registration to consul agents are done automatically by the services (Go, Node and Java services) once it starts thus eliminating static configuration files.
+4. All the services have health check setup which hits the health API endpoint on the service. And if the health is critical(i.e. service fails to work or crashes), service will be automatically be de-registered by consul thus eliminating failures in the application.
+5. Consul's inbuilt KV store is used to load DB configuration in the various services interacting with Database. KV store provides an encrypted Key Value store off which values can be accessed by accessing consul agent's localhost endpoint. This is an example of such GET call to fetch configuration from config store
+ `http://127.0.0.1:8500/v1/kv/database/username?raw`
+
 ### Application Access/Testing
  - To access the application, go to [Main Page](http://149.165.169.30:3000/login)
  - Features to validate:
