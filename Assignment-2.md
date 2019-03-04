@@ -4,9 +4,12 @@
 
 ### Napkin Diagram
 ![Napkin Diagram](https://github.com/airavata-courses/CodeNinja502/blob/master/napkin2.jpg)
-### Architecture
+<br />
+### Architecture<br />
 ![Architecture Diagram](https://github.com/airavata-courses/CodeNinja502/blob/master/Architecture.jpg)
 
+### Updated Architecture Diagram<br />
+![Revised Architecture Diagram](https://github.com/arswaroop/loginComponent/blob/master/Untitled%20Diagram.jpg)
 ## Main Goals
  - Implement continuous integration and deployment (CI/CD)
  - Deploy all on JetStream Virtual Machines
