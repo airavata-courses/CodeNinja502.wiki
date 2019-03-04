@@ -18,7 +18,7 @@
  - Developed pipelines in Jenkins for continuous integration and deployment (CI/CD)
 
 ### Continuous Integration and Delivery (CI/CD)
- - All the services are currently deployed on production servers. Below mentioned steps are just to tell how servies are built and deployed through Jenkins. To test the application, you can directly skip to "Application Access/Testing" section below.
+ - All the services are currently deployed on production servers. Below mentioned steps are just to tell how services are built and deployed through Jenkins. To test the application, you can directly skip to "Application Access/Testing" section below.
  - Steps to test our CI/CD:
    - Login to our [Jenkins](http://149.165.156.159:8080/)
    - Once all the build are completed the application goes live at [ProjectHub](http://149.165.169.30:3000/login)
