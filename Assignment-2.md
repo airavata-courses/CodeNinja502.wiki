@@ -51,7 +51,7 @@
    - To build and deploy this service, please go to item named "gateway" and click on "Build Now" in the left pane.
  
 
-### Service Registration , Discovery and Configuration manegement
+### Service Registration , Discovery and Configuration management
 - Consul by HashiCorp is used for service discovery. Salient features of Consul used in the project are listed below
 1. We are eliminating the use of hard-coded API calls to servers by using using Consul's discovery feature. 
 A Generic API call which looks like this
