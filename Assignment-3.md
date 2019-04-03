@@ -23,33 +23,33 @@ The load testing was performed on all the microservies as well as the frontend.
 
 |   Requests	|  Error Rate (%) |  Throughput(per second) 	|
 |:--:	|:---:	|:---:	|
-|         4000   |   |     |
-|         8000  |    |      |
-|         10000  |   | 
+|         4000   | 0.00  | 715.2   |
+|         8000  |  0.00  |  1182.2    |
+|         10000  |  37.47 | 1037.3
 
 **Results for Login Microservice (3 Replicas)**
 
 |   Requests	|  Error Rate (%) |  Throughput(per second) 	|
 |:--:	|:---:	|:---:	|
-|         4000   |   |     |
-|         8000  |    |      |
-|         10000  |   | 
+|         4000   |  0.00 |  983.0   |
+|         8000  |  0.00  |  1022.9    |
+|         10000  |  60.1 | 1002.4
 
 **Results for Fetch Microservice (3 Replicas)**
 
 |   Requests	|  Error Rate (%) |  Throughput(per second) 	|
 |:--:	|:---:	|:---:	|
-|         4000   |   |     |
-|         8000  |    |      |
-|         10000  |   | 
+|         4000   | 2.58  | 25.3    |
+|         8000  | 37.08   |  58.4    |
+|         10000  | 40.02  | 65.04
 
 **Results for Upload Microservice (3 Replicas)**
 
 |   Requests	|  Error Rate (%) |  Throughput(per second) 	|
 |:--:	|:---:	|:---:	|
-|         4000   |   |     |
-|         8000  |    |     |
-|         10000  |   | 
+|         4000   |  0.00 |  977.3   |
+|         8000  |  0.00  | 1348.8    |
+|         10000  |  77.26 | 799.0
 
 
 **Results for Frontend (5 Replicas)**
