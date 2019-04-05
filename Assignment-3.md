@@ -2,6 +2,16 @@
 
 #### Project Description: A portal to showcase projects/work using posts and people can seek advice or help from experts in the corresponding fields. Connect with the best. This portal can also be used as a project portfolio. Showcase your portfolio and get hired.
 
+### Napkin Diagram
+![Napkin Diagram](https://github.com/airavata-courses/CodeNinja502/blob/master/napkin2.jpg)
+<br />
+### Architecture<br />
+![Revised Architecture Diagram](https://github.com/arswaroop/loginComponent/blob/master/Untitled%20Diagram.jpg)
+
+### Updated Architecture Diagram<br />
+
+
+
 # Tasks Accomplished
 * Used Docker to containerize all the microservices.
 * Configuration management, load balancing and automatic deployment of containerized applications using Kubernetes.
