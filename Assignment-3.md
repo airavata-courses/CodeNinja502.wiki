@@ -93,3 +93,12 @@ The load testing was performed on all the microservies as well as the frontend.
 |         4000   | 0.00  | 1408.9    |
 |         8000  | 0.00   |  1753.6   |
 |         10000  | 0.00  | 2032.5
+
+
+### Application Access/Testing
+ - To access the application, go to [Main Page](http://149.165.171.60:30004/login)
+ - Features to validate:
+   - Any user should be able to sign up or login if the user already has an account.
+   - Once the user has logged in, the user should be able to create a post either using text or by selecting an image from local system or both. After this the user should also select the tag from the drop down menu.
+   - The user won't be allowed to create a post when both text and image are missing. 
+   - After this step, the user should be able to see posts from other people (Project Feed).    
