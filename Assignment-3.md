@@ -62,21 +62,6 @@ The load testing was performed on all the microservies as well as the frontend.
 |         10000  |  77.26 | 799.0
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 **Results for Frontend (5 Replicas)**
 
 |   Requests	|  Error Rate (%) |  Throughput(per second) 	|
