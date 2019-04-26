@@ -8,8 +8,6 @@
 ### Architecture<br />
 ![Revised Architecture Diagram](https://github.com/arswaroop/loginComponent/blob/master/Untitled%20Diagram.jpg)
 
-### Updated Architecture Diagram<br />
-
 
 
 # Tasks Accomplished
