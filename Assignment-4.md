@@ -3,11 +3,9 @@
 #### Project Description: A portal to showcase projects/work using posts and people can seek advice or help from experts in the corresponding fields. Connect with the best. This portal can also be used as a project portfolio. Showcase your portfolio and get hired.
 
 ## Task Accomplished
-* HAProxy on IU & TACC
-* Nginx Reverse Proxy
-* Blue-Green deployment on Kubernetes
-
-## Details 
+* Deployed all services across IU and TACC data centers
+* Implemented HAProxy and Nginx reverse proxy on IU and TACC
+* Setup Blue-Green deployment on Kubernetes for IU and TACC
 
 ### Blue - Green Deployment setup on Kubernetes
 
@@ -19,6 +17,7 @@ We have Jenkins Pipelines for blue and green deployment which builds and deploys
 * Enhanced security.
 
 ## Challenges faced
+
 
 
 
