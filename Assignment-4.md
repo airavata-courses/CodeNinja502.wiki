@@ -6,7 +6,7 @@
 ![Napkin Diagram](https://github.com/airavata-courses/CodeNinja502/blob/master/napkin2.jpg)
 <br />
 ### Architecture<br />
-![Architecture Diagram](https://github.com/airavata-courses/CodeNinja502/blob/master/Kubernetes.jpg)
+![Architecture Diagram](https://github.com/airavata-courses/CodeNinja502/blob/master/dgm.jpg)
 
 
 
