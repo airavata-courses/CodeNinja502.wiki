@@ -4,8 +4,8 @@
 
 ### Links 
 * HAProxy : http://149.165.169.30/ (UI)
-* Kubernetes IU: 149.165.157.53
-* Kubernetes TACC: 129.114.19.7
+* Kubernetes IU: http://149.165.157.53
+* Kubernetes TACC: http://129.114.19.7
 
 ### Napkin Diagram
 ![Napkin Diagram](https://github.com/airavata-courses/CodeNinja502/blob/master/napkin2.jpg)
