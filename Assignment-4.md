@@ -27,10 +27,10 @@ We have Jenkins Pipelines for blue and green deployment which builds and deploys
 
 ## Improvement from Milestone 3
 * High Availability and Scalability for the website.
-* Enhanced security.
+* Enhanced reliability.
 
 ## Challenges faced
-* 
+* Open ID Authentication.
 
 
 
