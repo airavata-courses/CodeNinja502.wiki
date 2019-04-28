@@ -3,9 +3,9 @@
 #### Project Description: A portal to showcase projects/work using posts and people can seek advice or help from experts in the corresponding fields. Connect with the best. This portal can also be used as a project portfolio. Showcase your portfolio and get hired.
 
 ### Links 
-* HAProxy : http://149.165.169.30/ (UI)
-* Kubernetes IU: http://149.165.157.53
-* Kubernetes TACC: http://129.114.19.7
+* [HAProxy](http://149.165.169.30/)
+* [Kubernetes IU](http://149.165.157.53)
+* [Kubernetes TACC](http://129.114.19.7)
 
 ### Napkin Diagram
 ![Napkin Diagram](https://github.com/airavata-courses/CodeNinja502/blob/master/napkin2.jpg)
